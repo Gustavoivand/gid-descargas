@@ -68,4 +68,6 @@ Versión candidata, previa a la definitiva.
 
 ## Uso
 
-El módulo base es gratuito para usar. El código fuente no se publica. Todos los derechos reservados. Ver [AVISO.md](AVISO.md).
+El módulo base es gratuito, también para trabajos por los que cobras y dentro de una empresa. Puedes compartir el instalador original, sin cambios y siempre gratis.
+
+El código fuente no se publica. Condiciones completas: [licencia gratuita del módulo base](LICENCIA.md).
