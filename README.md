@@ -71,3 +71,5 @@ Versión candidata, previa a la definitiva.
 El módulo base es gratuito, también para trabajos por los que cobras y dentro de una empresa. Puedes compartir el instalador original, sin cambios y siempre gratis.
 
 El código fuente no se publica. Condiciones completas: [licencia gratuita del módulo base](LICENCIA.md).
+
+Si quieres apoyar el desarrollo, puedes [donar](DONAR.md). Es voluntario.
